@@ -13,7 +13,7 @@ export default async function About({ parentClass = "about-us-area" }) {
             <div className="about-us-left-content-wrap bg-vactor-one">
               <div className="years-of-experience-card tmp-scroll-trigger tmp-fade-in animation-order-1">
                 <h2 className="counter card-title">
-                  <OdometerComponent max={10} /> +
+                  <OdometerComponent max={20} />
                 </h2>
                 <p className="card-para">{t("about.yearsOfExperience")}</p>
               </div>
